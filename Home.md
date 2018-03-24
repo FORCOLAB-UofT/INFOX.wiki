@@ -9,8 +9,9 @@ https://zh-google-styleguide.readthedocs.io/en/latest/google-python-styleguide/c
 
 ## Reference Book
 
-Flask Web开发：基于Python的Web应用开发实战
+[Python 之旅](http://funhacks.net/explore-python/)
 
+Flask Web开发：基于Python的Web应用开发实战
 
 
 ## Library / Framework：
